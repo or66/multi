@@ -7,7 +7,7 @@ node {
     def uploadSpec = """{
          "files": [
           {
-              "pattern": "*.gif",
+              "pattern": "*.gif", //test
               "target": "bar-generic/",
               "excludePatterns": ["*.DS_Store"],
                 "props": "system-api=https://fishtank.com;version=99.0.3.2;state=incremental;package=mccApp"
