@@ -1,6 +1,6 @@
 node {
    def ins = Artifactory.server 'eco'
-    //def server = Artifactory.newServer url: 'https://ecosysjfrog.jfrog.io/artifactory', username: 'ortil', password: 'Pass@1234'
+    //def server = Artifactory.newServer url: 'https://ecosysjfrog.jfrog.io/artifactory', username: 'ortil', password: 'Pa'
         //def ins = Jfrog.instance('free').artifactory()
 
     def buildInfo1 = Artifactory.newBuildInfo()
