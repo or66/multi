@@ -1,6 +1,8 @@
 node {
    def ins = Artifactory.server 'eco'
     //def server = Artifactory.newServer url: 'https://ecosysjfrog.jfrog.io/artifactory', username: 'ortil', password: 'Pass@1234'
+
+   
         //def ins = Jfrog.instance('free').artifactory()
 
     def buildInfo1 = Artifactory.newBuildInfo()
@@ -23,6 +25,8 @@ node {
        
        
         //   dir('b'){
+
+         
         //      git url: 'https://github.com/rms1000watt/hello-world-npm.git'
         //   buildInfo2 = server.upload spec: uploadSpec2
         //   buildInfo1.append buildInfo2
