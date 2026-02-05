@@ -4,21 +4,12 @@ node {
         //def ins = Jfrog.instance('free').artifactory()
 
     def buildInfo1 = Artifactory.newBuildInfo()
-    def uploadSpec = """{
-         "files": [
-          {
-              "pattern": "*.gif",
-              "target": "bar-generic/",
-              "excludePatterns": ["*.DS_Store"],
-                "props": "system-api=https://fishtank.com;version=99.0.3.2;state=incremental;package=mccApp"
-            }
-         ]
-        }"""
+
       stage ('Clone') {
            //dir('a'){
             git url: 'https://github.com/rms1000watt/hello-world-npm.git'
             // server.setProps spec: uploadSpec, props: "system-api=https:////fishtank.com;version=99.0.3.2;state=incremental;package=mccApp"
-        ins.upload spec: uploadSpec, buildInfo: buildInfo1
+        ins.upload spec: uploadSpec, buildInfo: build
           // }
        
        
